@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>Web RPG</title>
+<style>
+    body { margin:0; overflow:hidden; background:#000; }
+    #ui { position:absolute; top:10px; left:10px; color:white; font-family:sans-serif; z-index:2; }
+    #hp, #mp { width:200px; height:20px; background:red; margin-bottom:5px; }
+    #mp { background:blue; }
+    #touchControls { position:absolute; bottom:10px; left:10px; width:150px; height:150px; border-radius:50%; background:rgba(255,255,255,0.2); z-index:2; }
+    #joystick { width:50px; height:50px; border-radius:50%; background:rgba(255,255,255,0.5); position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); }
+</style>
+</head>
+<body>
+<div id="ui">
+    체력: <div id="hp"></div>
+    마나: <div id="mp"></div>
+</div>
+<div id="touchControls">
+    <div id="joystick"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/cannon-es@0.21.0/dist/cannon-es.js"></script>
+<script src="touch.js"></script>
+<script src="input.js"></script>
+<script src="ui.js"></script>
+<script src="player.js"></script>
+<script src="enemy.js"></script>
+<script src="npc.js"></script>
+<script src="items.js"></script>
+<script src="sound.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
